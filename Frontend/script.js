@@ -12,6 +12,7 @@ form.addEventListener("submit", async (e) => {
   input.value = "";
 
   try {
+    // nosemgrep: react-insecure-request -- local development server on this computer
     const response = await fetch("http://127.0.0.1:8000/chat", {
       method: "POST",
       headers: {
